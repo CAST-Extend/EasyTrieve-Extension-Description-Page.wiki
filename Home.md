@@ -157,10 +157,3 @@ The following list indicates all the elements/components of the technical packag
 
 # 8. Version of Documentation Used
 Version 2.1 of "Extension - Template description page" is used for this document.
-
-
- 
-
- 
- 
-
